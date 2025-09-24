@@ -60,7 +60,7 @@ pip install -r requirements.txt
 ![alt text](./images/4.png)
 
 
-11. Para poder cualquier demo sólo abrir una terminal y ejecutar el comando:
+11. Para poder probar cualquier demo sólo abrir una terminal y ejecutar el comando:
 
 ```bash 
 python name_file.py
